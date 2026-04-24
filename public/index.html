@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <title>SRM Challenge</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="left">
+        <h1>Hierarchy Inspector</h1>
+        <p>POST /bfhl</p>
+
+        <textarea id="input">A->B, A->C, B->D, C->E, E->F,
+X->Y, Y->Z, Z->X,
+P->Q, Q->R,
+G->H, G->H, G->I,
+hello, 1->2, A-></textarea>
+
+        <button id="submit">Submit</button>
+        <p id="status"></p>
+      </section>
+
+      <section class="right">
+        <div id="summary"></div>
+        <div id="trees"></div>
+        <pre id="raw">{}</pre>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

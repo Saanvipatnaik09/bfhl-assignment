@@ -1,0 +1,128 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+  color: #17211b;
+  min-height: 100vh;
+}
+
+
+main {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  gap: 20px;
+  padding: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+section {
+  background: linear-gradient(120deg, #ffffff 60%, #e3f6f5 100%);
+  border: 1px solid #b2c9e6;
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: 0 4px 24px 0 rgba(80, 120, 180, 0.07);
+  transition: box-shadow 0.2s;
+}
+section:hover {
+  box-shadow: 0 8px 32px 0 rgba(80, 120, 180, 0.13);
+}
+
+
+h1 {
+  margin-top: 0;
+  font-size: 42px;
+  background: linear-gradient(90deg, #146c5f 30%, #2e8bba 100%);
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+
+textarea {
+  width: 100%;
+  height: 300px;
+  padding: 14px;
+  box-sizing: border-box;
+  border-radius: 8px;
+  border: 1.5px solid #b2c9e6;
+  background: #fafdff;
+  font-size: 1.1em;
+  transition: border 0.2s;
+}
+textarea:focus {
+  outline: none;
+  border: 2px solid #2e8bba;
+  background: #eaf6fb;
+}
+
+
+button {
+  margin-top: 12px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #146c5f 60%, #2e8bba 100%);
+  color: #fff;
+  font-weight: bold;
+  font-size: 1.1em;
+  cursor: pointer;
+  box-shadow: 0 2px 8px 0 rgba(46, 139, 186, 0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+button:hover {
+  background: linear-gradient(90deg, #2e8bba 60%, #146c5f 100%);
+  box-shadow: 0 4px 16px 0 rgba(46, 139, 186, 0.16);
+}
+
+
+.card {
+  border: 1.5px solid #b2c9e6;
+  border-radius: 12px;
+  padding: 18px 16px;
+  margin-bottom: 16px;
+  background: linear-gradient(100deg, #fbfdfc 80%, #e3f6f5 100%);
+  box-shadow: 0 2px 8px 0 rgba(80, 120, 180, 0.06);
+}
+
+
+pre {
+  white-space: pre-wrap;
+  background: #f6faf7;
+  border: 1.5px solid #b2c9e6;
+  border-radius: 8px;
+  padding: 16px;
+  color: #2e8bba;
+  font-size: 1em;
+  margin-top: 18px;
+}
+
+/* Add some accent colors for summary and status */
+#summary .card {
+  border-left: 6px solid #2e8bba;
+  background: linear-gradient(90deg, #e3f6f5 60%, #fbfdfc 100%);
+}
+
+#status {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #146c5f;
+  min-height: 24px;
+}
+
+/* Tree visualization tweaks */
+ul {
+  padding-left: 24px;
+}
+li {
+  margin-bottom: 4px;
+  color: #146c5f;
+  font-weight: 500;
+}
+li b {
+  color: #2e8bba;
+}
